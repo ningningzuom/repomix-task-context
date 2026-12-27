@@ -1,5 +1,7 @@
 # Repomix Task Context
 
+English | [简体中文](README.zh-CN.md)
+
 Repomix Task Context (`https://github.com/ningningzuom/repomix-task-context`) is an independent, MIT-licensed derivative of [Repomix](https://github.com/yamadashy/repomix) focused on task-aware code context retrieval under a fixed token budget. This repository is not the official upstream Repomix distribution and is not affiliated with the official Repomix npm package or website.
 
 This tool selects read-only code excerpts to inform developers and AI coding workflows. It does not edit files, generate patches, or fix bugs automatically.
