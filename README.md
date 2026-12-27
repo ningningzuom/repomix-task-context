@@ -312,4 +312,6 @@ Bug reports, test cases, and focused pull requests are welcome at `https://githu
 
 Released under the MIT License; see [LICENSE](LICENSE).
 
-Based on [Repomix](https://github.com/yamadashy/repomix) by Kazuki Yamada and contributors (upstream MIT License). All upstream copyright notices remain applicable. This derivative is maintained independently and is not affiliated with the official Repomix project, npm package, or website.
+**Upstream project:** [Repomix](https://github.com/yamadashy/repomix), created and maintained by Kazuki Yamada ([@yamadashy](https://github.com/yamadashy)) and contributors. Upstream copyright notices and the MIT License remain intact.
+
+**Independent derivative:** [Repomix Task Context](https://github.com/ningningzuom/repomix-task-context), maintained by [@ningningzuom](https://github.com/ningningzuom). The task-aware retrieval extensions are developed independently of upstream Repomix. This repository is not affiliated with, endorsed by, or maintained by the official Repomix project.
